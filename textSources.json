@@ -1,0 +1,176 @@
+[
+  {
+    "slug": "rationality-ch05",
+    "title": "Chapter 5: Rationality and Logic",
+    "type": "book_chapter",
+    "source": {
+      "author": "Steven Pinker",
+      "title": "Rationality",
+      "year": 2021
+    },
+    "insights": [
+      "Logic and rationality are necessary tools for clear thinking.",
+      "Deductive reasoning ensures internal consistency of beliefs."
+    ],
+    "references": [
+      {
+        "slug": "thinkingfastslow-ch01",
+        "reason": "Cross-reference added before explicit reasons were supported."
+      },
+      {
+        "slug": "blog-cognitivebias101",
+        "reason": "Cross-reference added before explicit reasons were supported."
+      },
+      {
+        "slug": "magazine-natureai-2023",
+        "reason": "This reference was added to ensure bidirectional integrity."
+      },
+      {
+        "slug": "snippet-inductivefallacy",
+        "reason": "This reference was added to ensure bidirectional integrity."
+      }
+    ],
+    "version": 1,
+    "book_total_chapters": 12
+  },
+  {
+    "slug": "thinkingfastslow-ch01",
+    "title": "Chapter 1: The Characters of the Story",
+    "type": "book_chapter",
+    "source": {
+      "author": "Daniel Kahneman",
+      "title": "Thinking, Fast and Slow",
+      "year": 2011
+    },
+    "insights": [
+      "System 1 is fast, automatic, and emotional; System 2 is slow, deliberate, and logical.",
+      "Much of our daily thinking is governed by System 1."
+    ],
+    "references": [
+      {
+        "slug": "rationality-ch05",
+        "reason": "This reference was added to ensure bidirectional integrity."
+      }
+    ],
+    "version": 1,
+    "book_total_chapters": 38
+  },
+  {
+    "slug": "magazine-natureai-2023",
+    "title": "AI and Human Reasoning",
+    "type": "magazine_article",
+    "source": {
+      "author": "Jane Smith",
+      "title": "Nature Magazine",
+      "year": 2023
+    },
+    "insights": [
+      "AI models mimic human reasoning but lack explainability.",
+      "Cognitive bias is often amplified in AI datasets."
+    ],
+    "references": [
+      {
+        "slug": "rationality-ch05",
+        "reason": "Cross-reference added before explicit reasons were supported."
+      },
+      {
+        "slug": "blog-cognitivebias101",
+        "reason": "This reference was added to ensure bidirectional integrity."
+      }
+    ],
+    "version": 1
+  },
+  {
+    "slug": "blog-cognitivebias101",
+    "title": "Understanding Cognitive Bias",
+    "type": "blog_post",
+    "source": {
+      "author": "Alex Doe",
+      "title": "Cognitive Clarity Blog",
+      "year": 2020
+    },
+    "insights": [
+      "Cognitive biases are mental shortcuts that can distort reasoning.",
+      "Awareness of biases helps improve decision-making."
+    ],
+    "references": [
+      {
+        "slug": "magazine-natureai-2023",
+        "reason": "Cross-reference added before explicit reasons were supported."
+      },
+      {
+        "slug": "flow-ch01",
+        "reason": "The text's focus on how our perceptions shape our experience is directly relevant to the concept of cognitive biases and their impact on judgment and decision-making."
+      },
+      {
+        "slug": "flow-ch02",
+        "reason": "The text's emphasis on how selective attention shapes our perception and interpretation of reality is directly relevant to the concept of cognitive biases."
+      },
+      {
+        "slug": "rationality-ch05",
+        "reason": "This reference was added to ensure bidirectional integrity."
+      }
+    ],
+    "version": 1
+  },
+  {
+    "slug": "snippet-inductivefallacy",
+    "title": "The Inductive Fallacy",
+    "type": "snippet",
+    "source": {},
+    "insights": [
+      "Assuming future outcomes based on past events without justification can lead to errors.",
+      "Inductive reasoning is powerful but inherently uncertain."
+    ],
+    "references": [
+      {
+        "slug": "rationality-ch05",
+        "reason": "Cross-reference added before explicit reasons were supported."
+      }
+    ],
+    "version": 1
+  },
+  {
+    "slug": "flow-ch01",
+    "title": "Chapter 1: HAPPINESS REVISITED",
+    "type": "book_chapter",
+    "source": {
+      "author": "Mihaly Csikszent",
+      "title": "Flow"
+    },
+    "insights": [
+      "Achieving happiness requires cultivating control over inner experience and consciously chosen goals.",
+      "The pursuit of challenging goals, leading to a state of 'flow', contributes significantly to happiness.",
+      "Rising expectations, fueled by material affluence, often hinder contentment."
+    ],
+    "references": [
+      {
+        "slug": "blog-cognitivebias101",
+        "reason": "The text's focus on how our perceptions shape our experience is directly relevant to the concept of cognitive biases and their impact on judgment and decision-making."
+      }
+    ],
+    "version": 1,
+    "book_total_chapters": 10
+  },
+  {
+    "slug": "flow-ch02",
+    "title": "Chapter 2: THE ANATOMY OF CONSCIOUSNESS",
+    "type": "book_chapter",
+    "source": {
+      "author": "Mihaly Csikszent",
+      "title": "Flow"
+    },
+    "insights": [
+      "Attention acts as a filter, selecting relevant information from a vast array of sensory input and shaping our experience.",
+      "Optimal experience ('flow') arises when attention is effortlessly invested in congruent goals, leading to enhanced self-confidence and enjoyment."
+    ],
+    "references": [
+      {
+        "slug": "blog-cognitivebias101",
+        "reason": "The text's emphasis on how selective attention shapes our perception and interpretation of reality is directly relevant to the concept of cognitive biases."
+      }
+    ],
+    "version": 1,
+    "book_total_chapters": 10
+  }
+]

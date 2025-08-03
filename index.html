@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flashcards App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="#" id="tools-link">Tools</a>
+        </nav>
+    </header>
+    <main id="app">
+        <h1>Flashcards App v0</h1>
+    </main>
+    
+    <!-- Tools Modal -->
+    <div id="tools-modal" class="modal hidden">
+        <div class="modal-content">
+            <h2>Tools</h2>
+            <div>
+                <h3>Export Study State</h3>
+                <textarea id="export" readonly></textarea>
+                <button id="copy-export">Copy</button>
+            </div>
+            <div>
+                <h3>Import Study State</h3>
+                <textarea id="import" placeholder="Enter state string (e.g., rationality-ch05:3/5;rationality-ch06:0/2)"></textarea>
+                <button id="load-import">Load</button>
+            </div>
+            <div>
+                <h3>Source Browser</h3>
+                <button id="source-browser-link">Browse Sources</button>
+            </div>
+            <div>
+                <h3>Slug Generator</h3>
+                <a href="slug-generator.html" target="_blank">Open Slug Generator</a>
+            </div>
+            <button id="close-modal">Close</button>
+        </div>
+    </div>
+    
+    <!-- Source Browser Modal -->
+    <div id="source-browser-modal" class="modal hidden">
+        <div class="modal-content">
+            <h2>Source Browser</h2>
+            <div id="source-list">
+                <!-- Sources will be populated here -->
+            </div>
+            <button id="close-source-browser">Close</button>
+        </div>
+    </div>
+    
+    <script src="app.js" defer></script>
+</body>
+</html> 

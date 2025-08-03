@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Slug Generator - Flashcards App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main id="app">
+        <h1>Slug Generator</h1>
+        
+        <div class="form-container">
+            <label for="content-type">Content Type:</label>
+            <select id="content-type">
+                <option value="book_chapter">Book Chapter</option>
+                <option value="magazine_article">Magazine Article</option>
+                <option value="blog_post">Blog Post</option>
+                <option value="snippet">Text Snippet</option>
+            </select>
+            
+            <div id="form-fields">
+                <!-- Dynamic form fields will be inserted here -->
+            </div>
+            
+            <div id="slug-output">
+                <label for="generated-slug">Generated Slug:</label>
+                <input type="text" id="generated-slug" readonly>
+                <button id="copy-slug">Copy</button>
+            </div>
+        </div>
+        
+        <div class="navigation">
+            <a href="index.html">← Back to Flashcards</a>
+        </div>
+    </main>
+    
+    <script src="sluggen.js"></script>
+</body>
+</html> 

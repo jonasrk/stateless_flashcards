@@ -1,0 +1,46 @@
+name: Validate Database
+
+on:
+  - push
+  - pull_request
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v4
+      
+    - name: Set up Python
+      uses: actions/setup-python@v4
+      with:
+        python-version: '3.11'
+        
+    - name: Install uv
+      uses: astral-sh/setup-uv@v1
+      with:
+        version: latest
+        
+    - name: Validate database
+      run: |
+        uv run --with jsonschema python validate_data.py
+        
+    - name: Check for duplicate slugs
+      run: |
+        python -c "
+        import json
+        with open('textSources.json', 'r') as f:
+            data = json.load(f)
+        
+        slugs = [entry['slug'] for entry in data]
+        duplicates = [slug for slug in set(slugs) if slugs.count(slug) > 1]
+        
+        if duplicates:
+            print('❌ Duplicate slugs found:')
+            for slug in duplicates:
+                print(f'  - {slug}')
+            exit(1)
+        else:
+            print('✅ No duplicate slugs found')
+        "

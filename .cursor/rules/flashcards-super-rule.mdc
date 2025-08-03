@@ -1,0 +1,80 @@
+---
+alwaysApply: false
+---
+# Flashcard App Development Rules
+
+## 🎯 Core Development Workflow
+
+For EVERY change we make, we MUST follow this systematic approach:
+
+### 1. **Always Read Design Documents First**
+- **READ** the entire `README.md` design document to understand project requirements, constraints, and architecture
+- **READ** `schema.json` to understand the database structure and data validation rules  
+- **READ** `todo.md` to identify the next uncompleted substep
+
+### 2. **Work Only on Next Uncompleted Substep**
+- Identify the **next substep** in `todo.md` that hasn't been marked as "DONE"
+- Work **ONLY** on that specific substep - do not skip ahead or work on multiple substeps
+- Follow the exact implementation instructions in the substep
+
+### 3. **Agent-User Collaboration Pattern**
+1. **Agent implements** the next uncompleted substep
+2. **User tests** the implementation as specified in the substep
+3. **User provides feedback** on the test results
+4. **Agent improves** the code based on feedback OR **User marks as done** if test passes
+5. **Move to next uncompleted substep** only after current one is complete
+
+### 4. **Coding Guidelines (MANDATORY)**
+
+#### Language & Frameworks
+- Use **vanilla JavaScript**, **HTML**, and **CSS** only
+- **NO** frameworks like React, Vue, Angular, Bootstrap, or Tailwind
+- **ZERO dependencies** unless absolutely required
+- Making it pretty is not necessary at all. Instead, we're aiming to write the minimum amount of (clean) code possible, to reach the spec.
+
+#### Implementation Principles  
+- Write **minimal code** to achieve desired functionality
+- Use **simple DOM manipulation** - no virtual DOMs or shadow DOMs
+- Keep state in **plain JS objects** (no reactive frameworks)
+- Write **modular JS** but avoid build tools - no bundlers
+- Prioritize **offline-first** behavior
+- Design for **readability and simplicity** over cleverness
+
+#### Code Quality
+- Keep commits **tiny** (ideally one per substep)
+- Each step should be **visually testable** by reloading `index.html`
+- Follow the **exact folder layout** specified in README.md
+- Maintain **offline functionality** throughout development
+
+### 5. **Development Process**
+- **Never skip substeps** - complete them in order
+- **Follow the schema** strictly - all data must conform to `schema.json`
+- **Keep the app functional** at every step - no broken states
+
+### 6. **File Structure Compliance**
+```
+flashcards-app/
+├── index.html              # Main app (flashcard view)
+├── app.js                  # Flashcard logic  
+├── textSources.json        # Static content data
+├── style.css               # Optional light styling
+├── slug-generator.html     # Slug tool
+├── sluggen.js              # JS logic for slug generator
+├── validate_data.py        # JSON schema validator
+├── validate_state.py       # State string checker
+├── schema.json             # JSON Schema file
+└── README.md               # Design document
+```
+
+### 7. **Quality Assurance**
+- **Maintain clean, readable code** with proper comments
+
+### 8. **Communication Protocol**
+- **Agent**: "I'm working on substep X.Y.Z - [description]"
+- **User**: ... gives feedback about what worked and what did not
+- **Agent**: "Improving based on feedback" OR "Ready for next substep"
+- **User**: ... marks substep as DONE and says continue!
+
+---
+
+**Remember**: This is a systematic, incremental development process. Each substep builds on the previous one. Never rush or skip steps. Quality and adherence to the design document are paramount. 

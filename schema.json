@@ -1,0 +1,72 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "https://example.com/textSource.schema.json",
+    "title": "TextSourceList",
+    "type": "array",
+    "items": {
+      "type": "object",
+      "required": ["slug", "title", "type", "version"],
+      "properties": {
+        "slug": {
+          "type": "string",
+          "pattern": "^[a-z0-9\\-]+$",
+          "description": "Unique identifier (lowercase, dash-separated)"
+        },
+        "title": {
+          "type": "string",
+          "description": "Title of the text source"
+        },
+        "type": {
+          "type": "string",
+          "enum": ["book_chapter", "magazine_article", "blog_post", "snippet"],
+          "description": "Category of the text source"
+        },
+        "source": {
+          "type": "object",
+          "properties": {
+            "author": { "type": "string" },
+            "title": { "type": "string" },
+            "year": { "type": "integer" }
+          },
+          "required": [],
+          "additionalProperties": false
+        },
+        "insights": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "List of insight strings"
+        },
+        "references": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["slug", "reason"],
+            "properties": {
+              "slug": {
+                "type": "string",
+                "pattern": "^[a-z0-9\\-]+$",
+                "description": "Unique identifier of the referenced text source"
+              },
+              "reason": {
+                "type": "string",
+                "description": "Explanation for why the reference is made"
+              }
+            },
+            "additionalProperties": false
+          },
+          "description": "List of references to other text sources, including the reason for the reference"
+        },
+        "version": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Schema version for this entry"
+        },
+        "book_total_chapters": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Number of chapters in the book (used for progress tracking)"
+        }
+      },
+      "additionalProperties": false
+    }
+  }
